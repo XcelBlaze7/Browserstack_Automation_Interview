@@ -1,0 +1,26 @@
+[{anTuTuScore=842080, price=85999, name=Samsung Galaxy S22}, {anTuTuScore=630794, price=54990, name=Vivo X60 Pro}, {anTuTuScore=794634, price=23999, name=OnePlus 9}, {anTuTuScore=621879, price=49900, name=Apple iPhone 12}]
+***********************************************
+Printing name and price in ascending order
+OnePlus 9 23999
+Apple iPhone 12 49900
+Vivo X60 Pro 54990
+Samsung Galaxy S22 85999
+***********************************************
+Printing name and anTuTu score in descending order
+Samsung Galaxy S22 842080
+OnePlus 9 794634
+Vivo X60 Pro 630794
+Apple iPhone 12 621879
+***********************************************
+PASSED: tests.TC001.test
+
+===============================================
+    Default test
+    Tests run: 1, Failures: 0, Skips: 0
+===============================================
+
+
+===============================================
+Default suite
+Total tests run: 1, Passes: 1, Failures: 0, Skips: 0
+===============================================
